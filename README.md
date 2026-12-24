@@ -6,7 +6,7 @@ I'm open to new roles. Email me at me@brianhuyvo.com, or find me on [LinkedIn][l
 
 #### Blu-ray in the browser
 
-- [Seikou][seikou] plays Blu-ray discs in a browser tab, on desktop and phone. It handles disc menus, H.264 and HEVC video, Dolby and DTS audio, and subtitles, and an optional home server streams a whole library. [Try it][seikou-demo].
+- [Seikō][seikou] plays Blu-ray discs in a browser tab, on desktop and phone. It handles disc menus, H.264 and HEVC video, Dolby and DTS audio, and subtitles, and an optional home server streams a whole library. [Try it][seikou-demo].
 - [bluray-player][bluray-player], [bdmux][bdmux] and [bd-remux-tool][bd-remux-tool] are the libraries and tools I wrote along the way.
 
 #### Flight simulation
